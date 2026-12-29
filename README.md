@@ -1,72 +1,68 @@
 # 账号仓库总览
 
-`supdeme` 名下全部仓库的索引与分类。分两类：**自建**（原创项目）与 **Fork**（上游镜像，每日自动同步）。
+`supdeme` 名下全部仓库的索引与分类，当前共 **28 个**：
 
-- 自建：4 个
-- Fork：10 个
-- 所有 Fork 均配置了每北京 11:17 自动与上游同步，并把上游 Release 安装包镜像到本仓库
+- **自建：11 个**
+- **Fork：17 个**
 
----
+所有 Fork 均已配置 `github-fork-autosync v2.4.0`：每天自动跟随上游默认分支，仅镜像最新稳定版 Release，保留来源清单与 `Upstream-URL`，并在下载前后核对附件大小与 SHA-256。
 
-## 一、Windows 桌面效率
+## 一、自建仓库（11）
 
-| 仓库 | 类型 | 说明 | 许可 |
+| 仓库 | 方向 | 说明 | 可见性 / 许可 |
 |---|---|---|---|
-| [PowerToys](https://github.com/supdeme/PowerToys) | Fork · `microsoft/PowerToys` | 微软官方效率工具集（FancyZones、PowerRename、Awake 等） | MIT |
-| [auto-clicker](https://github.com/supdeme/auto-clicker) | 自建 | Windows 桌面连点器，固定坐标自动点击，纯 Python 标准库 + ctypes，无需 pywin32/pynput | 非商业 |
-| [Filee](https://github.com/supdeme/Filee) | Fork · `KnifeLemon/Filee` | 离线文件格式转换器，拖拽转换 263 种格式（图片/PDF/Office/HWP/音视频/电子书/压缩包），不上传云端、不依赖 Office | MIT |
-| [GeZi-downloader](https://github.com/supdeme/GeZi-downloader) | Fork · `huaotem-bot/GeZi-downloader` | 鸽子下载：Windows 四网盘下载器（夸克/UC/阿里云盘/迅雷云盘），分享链接解析、免转存直链、多连接并发、边下边播、断点续传 | AGPL-3.0 |
+| [github-fork-autosync](https://github.com/supdeme/github-fork-autosync) | GitHub 自动化 | Fork 创建、每日源码快照同步、Release 校验镜像、旧镜像迁移与版本巡检 Skill | 公开 · 非商业 |
+| [codex-lens](https://github.com/supdeme/codex-lens) | macOS / Codex | Codex Mac 的费用、实时用时、完成提醒与 Apple Watch 推送伙伴 | 公开 · MIT |
+| [codex-plugin-inventory](https://github.com/supdeme/codex-plugin-inventory) | Codex | 本机 Codex 插件与技能清单 | 公开 |
+| [auto-clicker](https://github.com/supdeme/auto-clicker) | Windows 工具 | 固定坐标自动点击，纯 Python 标准库 + ctypes | 公开 · 非商业 |
+| [rubik-kociemba](https://github.com/supdeme/rubik-kociemba) | 算法 | Kociemba 两阶段 + IDA* 三阶魔方求解器 | 公开 · 非商业 |
+| [multi-rail-power-board](https://github.com/supdeme/multi-rail-power-board) | 开源硬件 | USB-C / Micro-USB / 电池输入的多路电源板工程 | 公开 · CC BY-NC-SA 4.0 |
+| [bookmarks](https://github.com/supdeme/bookmarks) | 私人工具 | 「拾光集」私人网址与资源收藏夹，静态离线网页 | 私有 |
+| [lacexr-nav-archive](https://github.com/supdeme/lacexr-nav-archive) | 私人归档 | 乐享导航公开目录完整离线归档：1972 条站点、72 个分类、1785 条长正文 | 私有 |
+| [mzip](https://github.com/supdeme/mzip) | Swift | 私人工具项目 | 私有 |
+| [supdeme](https://github.com/supdeme/supdeme) | 个人主页 | GitHub 个人资料 README 与项目导航 | 公开 |
+| [repo-catalog](https://github.com/supdeme/repo-catalog) | 索引 | 当前全部仓库的分类与维护说明 | 公开 |
 
-## 二、远程控制
+## 二、Fork：AI、设计与技能（7）
 
-| 仓库 | 类型 | 说明 | 许可 |
-|---|---|---|---|
-| [crossdesk](https://github.com/supdeme/crossdesk) | Fork · `kunkundi/crossdesk` | 轻量跨平台远程桌面，支持 Web 客户端访问；MiniRTC 内核，覆盖 Windows / macOS / Linux / 移动端 | 非商业 |
+| 仓库 | 上游 | 说明 |
+|---|---|---|
+| [SymHost](https://github.com/supdeme/SymHost) | `Mukicheung/SymHost` | 本地优先的个人 AI 系统、跨 Agent 工作台与 SQLite 记忆库 |
+| [agent-desktop](https://github.com/supdeme/agent-desktop) | `vercel-labs/agent-desktop` | 给 AI Agent 使用的电脑操作 CLI |
+| [Cue](https://github.com/supdeme/Cue) | `Mukicheung/Cue` | 豆瓣想看同步、115/飞牛影视联动与磁力下载的私人观影系统 |
+| [emilkowalski-skills](https://github.com/supdeme/emilkowalski-skills) | `emilkowalski/skills` | 面向设计师与工程师的 AI Skills 集合 |
+| [mattpocock-skills](https://github.com/supdeme/mattpocock-skills) | `mattpocock/skills` | 面向工程师的 AI Skills 集合 |
+| [ui-moments](https://github.com/supdeme/ui-moments) | `guanmo-ai/ui-moments` | 交互与动效案例集 |
+| [LiquidMorphFree](https://github.com/supdeme/LiquidMorphFree) | `gugeyutou-hash/LiquidMorphFree` | Windows PowerPoint 液态玻璃特效插件 |
 
-## 三、AI 与 Agent
+## 三、Fork：工具、下载与媒体（6）
 
-| 仓库 | 类型 | 说明 | 许可 |
-|---|---|---|---|
-| [agent-desktop](https://github.com/supdeme/agent-desktop) | Fork · `vercel-labs/agent-desktop` | 给 AI Agent 用的"电脑操作"CLI（Rust） | Apache-2.0 |
-| [github-fork-autosync](https://github.com/supdeme/github-fork-autosync) | 自建 | GitHub 仓库克隆/Fork + 每日自动同步的技能包：AI 可读 `SKILL.md` + 给人看的逐步指南 | 非商业 |
-| [emilkowalski-skills](https://github.com/supdeme/emilkowalski-skills) | Fork · `emilkowalski/skills` | 给设计师与工程师的 AI Skills 集合 | MIT |
-| [mattpocock-skills](https://github.com/supdeme/mattpocock-skills) | Fork · `mattpocock/skills` | 给工程师的 AI Skills 集合，来自作者 `.agents` 目录 | MIT |
+| 仓库 | 上游 | 说明 |
+|---|---|---|
+| [PowerToys](https://github.com/supdeme/PowerToys) | `microsoft/PowerToys` | 微软 Windows 效率工具集 |
+| [Filee](https://github.com/supdeme/Filee) | `KnifeLemon/Filee` | 支持 263 种格式的离线文件转换器 |
+| [GeZi-downloader](https://github.com/supdeme/GeZi-downloader) | `huaotem-bot/GeZi-downloader` | 鸽子下载：Windows 四网盘下载器 |
+| [apple-music-downloader](https://github.com/supdeme/apple-music-downloader) | `AMDL-Web/apple-music-downloader` | Apple Music Hi-Res ALAC / Dolby Atmos 下载工具 |
+| [letmedrive](https://github.com/supdeme/letmedrive) | `Mukicheung/letmedrive` | WebHID 通用网页键盘驱动与在线改键平台 |
+| [epidemic-sound-zh](https://github.com/supdeme/epidemic-sound-zh) | `Mukicheung/epidemic-sound-zh` | Epidemic Sound 原位中文术语界面 |
 
-> 两个 skills 仓库名字带前缀，是因为上游都叫 `skills`，同一账号下不能重名。
+## 四、Fork：远程、系统、容器与网络（4）
 
-## 四、设计 / 视觉特效
+| 仓库 | 上游 | 说明 |
+|---|---|---|
+| [crossdesk](https://github.com/supdeme/crossdesk) | `kunkundi/crossdesk` | 支持 Web 客户端的轻量跨平台远程桌面 |
+| [LiveContainer](https://github.com/supdeme/LiveContainer) | `LiveContainer/LiveContainer` | 无需实际安装即可运行 iOS 应用的容器 |
+| [macos-sysdata](https://github.com/supdeme/macos-sysdata) | `Jarvis322/macos-sysdata` | 查看并逐项解释、清理 macOS「系统数据」的菜单栏工具 |
+| [clash](https://github.com/supdeme/clash) | `Ieooo/clash` | 网络代理工具 |
 
-| 仓库 | 类型 | 说明 | 许可 |
-|---|---|---|---|
-| [ui-moments](https://github.com/supdeme/ui-moments) | Fork · `guanmo-ai/ui-moments` | 交互与动效案例集，可在线预览、可抄源码（Astryx 构建） | MIT |
-| [LiquidMorphFree](https://github.com/supdeme/LiquidMorphFree) | Fork · `gugeyutou-hash/LiquidMorphFree` | Windows 版 PowerPoint 的液态玻璃特效插件：玻璃材质、边光调节、动画导出、拖动后自动重渲染 | MIT |
+## 许可说明
 
-## 五、算法实践
-
-| 仓库 | 类型 | 说明 | 许可 |
-|---|---|---|---|
-| [rubik-kociemba](https://github.com/supdeme/rubik-kociemba) | 自建 | 三阶魔方最速求解器：Kociemba 两阶段 + IDA* + 自建剪枝表，C++17 单文件零依赖，1000 例实测平均 20.31 步 / 3.47 ms，无任何公式库 | 非商业 |
-
-## 六、硬件
-
-| 仓库 | 类型 | 说明 | 许可 |
-|---|---|---|---|
-| [multi-rail-power-board](https://github.com/supdeme/multi-rail-power-board) | 自建 | 多路电源板：USB-C / Micro-USB / 电池输入，输出 +12V / -12V / +5V / -5V / +3.3V，立创EDA专业版工程 | CC BY-NC-SA 4.0 |
-
-## 七、macOS 系统工具
-
-| 仓库 | 类型 | 说明 | 许可 |
-|---|---|---|---|
-| [macos-sysdata](https://github.com/supdeme/macos-sysdata) | Fork · `Jarvis322/macos-sysdata` | 菜单栏小工具：拆解 macOS"系统数据"占用，逐项解释并给出删除命令，执行前先展示命令 | 上游专有 |
-
----
-
-## 许可约定
-
-- **自建项目**：源码公开、可自由修改、可再开源，**但禁止商用**（含修改后的版本）
-- **Fork 项目**：许可保持上游原样，不做改动。其中 `macos-sysdata` 上游已转为专有许可，使用需谨慎
+- 自建项目的许可以各仓库根目录 `LICENSE` 为准；`auto-clicker`、`github-fork-autosync`、`rubik-kociemba` 使用非商业许可，`multi-rail-power-board` 使用 CC BY-NC-SA 4.0。
+- Fork 的代码与 Release 附件保持上游原许可，不在镜像中变更；使用或再分发前应查看对应上游仓库的 `LICENSE`。
+- 私有仓库仅作为个人工具或离线备份，不对应公开再分发授权。
 
 ## 维护说明
 
-- 新增仓库后请同步更新本文件对应分类
-- Fork 的同步工作流位于各仓库 `.github/workflows/sync-upstream.yml`，采用 `merge-upstream` 服务端合并，避免 `GITHUB_TOKEN` 因缺少 workflow 权限导致推送失败
+- 当前数量：**自建 11 + Fork 17 = 28**。增删仓库或迁移可见性后同步更新本文件。
+- 每个 Fork 的同步配置位于 `.github/workflows/sync-upstream.yml`，使用 `github-fork-autosync v2.4.0`；版本巡检可运行 `fork_autosync.py check-updates --owner supdeme --verify-config`。
+- Fork 采用完整源码快照对齐并保留自身 `.github/workflows/`；Release 校验通过后才发布，默认不覆盖已发布附件。
