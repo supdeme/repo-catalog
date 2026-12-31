@@ -5,7 +5,7 @@
 - **自建：11 个**
 - **Fork：20 个**
 
-所有 Fork 均已配置 `github-fork-autosync v2.4.0`：每天自动跟随配置的上游分支，并按各仓库策略镜像最新已发布 Release（默认包含预发布版），保留来源清单与 `Upstream-URL`，核对附件大小与 SHA-256。
+所有 Fork 均已配置 `github-fork-autosync v2.4.0`：每天自动跟随配置的上游分支并镜像最新已发布 Release，保留来源清单与 `Upstream-URL`，核对附件大小与 SHA-256。17 个既有 Fork 使用仅稳定版策略（`INCLUDE_PRERELEASES: "false"`）；新加入的 `ds-control`、`Poster-Workflow`、`um-cli` 使用默认策略，也镜像预发布版。
 
 ## 一、自建仓库（11）
 
@@ -69,3 +69,4 @@
 - 当前数量：**自建 11 + Fork 20 = 31**。增删仓库或迁移可见性后同步更新本文件。
 - 每个 Fork 的同步配置位于 `.github/workflows/sync-upstream.yml`，使用 `github-fork-autosync v2.4.0`；版本巡检可运行 `fork_autosync.py check-updates --owner supdeme --verify-config`。
 - Fork 采用完整源码快照对齐并保留自身 `.github/workflows/`；Release 校验通过后才发布，默认不覆盖已发布附件。
+- 最近巡检（2026-12-31）：20 个 Fork 均为 v2.4.0，配置校验通过，继承的上游工作流已禁用，仅保留同步工作流。`clash` 所跟随的 `Ieooo/clash` 最后推送停留在 2023-12-14，同步链路正常，但上游本身长期未更新。
