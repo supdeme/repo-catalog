@@ -1,11 +1,11 @@
 # 账号仓库总览
 
-`supdeme` 名下全部仓库的索引与分类，当前共 **28 个**：
+`supdeme` 名下全部仓库的索引与分类，当前共 **31 个**：
 
 - **自建：11 个**
-- **Fork：17 个**
+- **Fork：20 个**
 
-所有 Fork 均已配置 `github-fork-autosync v2.4.0`：每天自动跟随上游默认分支，仅镜像最新稳定版 Release，保留来源清单与 `Upstream-URL`，并在下载前后核对附件大小与 SHA-256。
+所有 Fork 均已配置 `github-fork-autosync v2.4.0`：每天自动跟随配置的上游分支，并按各仓库策略镜像最新已发布 Release（默认包含预发布版），保留来源清单与 `Upstream-URL`，核对附件大小与 SHA-256。
 
 ## 一、自建仓库（11）
 
@@ -23,7 +23,7 @@
 | [supdeme](https://github.com/supdeme/supdeme) | 个人主页 | GitHub 个人资料 README 与项目导航 | 公开 |
 | [repo-catalog](https://github.com/supdeme/repo-catalog) | 索引 | 当前全部仓库的分类与维护说明 | 公开 |
 
-## 二、Fork：AI、设计与技能（7）
+## 二、Fork：AI、设计与技能（9）
 
 | 仓库 | 上游 | 说明 |
 |---|---|---|
@@ -34,8 +34,10 @@
 | [mattpocock-skills](https://github.com/supdeme/mattpocock-skills) | `mattpocock/skills` | 面向工程师的 AI Skills 集合 |
 | [ui-moments](https://github.com/supdeme/ui-moments) | `guanmo-ai/ui-moments` | 交互与动效案例集 |
 | [LiquidMorphFree](https://github.com/supdeme/LiquidMorphFree) | `gugeyutou-hash/LiquidMorphFree` | Windows PowerPoint 液态玻璃特效插件 |
+| [ds-control](https://github.com/supdeme/ds-control) | `Lunar13737/ds-control` | 把 PS5 DualSense 变成电脑遥控器、语音输入与 AI Agent 审批入口 |
+| [Poster-Workflow](https://github.com/supdeme/Poster-Workflow) | `Lunar13737/Poster-Workflow` | macOS 学术海报批处理：本地 OCR、论文信息提取与中文 Markdown 报告 |
 
-## 三、Fork：工具、下载与媒体（6）
+## 三、Fork：工具、下载与媒体（7）
 
 | 仓库 | 上游 | 说明 |
 |---|---|---|
@@ -45,6 +47,7 @@
 | [apple-music-downloader](https://github.com/supdeme/apple-music-downloader) | `AMDL-Web/apple-music-downloader` | Apple Music Hi-Res ALAC / Dolby Atmos 下载工具 |
 | [letmedrive](https://github.com/supdeme/letmedrive) | `Mukicheung/letmedrive` | WebHID 通用网页键盘驱动与在线改键平台 |
 | [epidemic-sound-zh](https://github.com/supdeme/epidemic-sound-zh) | `Mukicheung/epidemic-sound-zh` | Epidemic Sound 原位中文术语界面 |
+| [um-cli](https://github.com/supdeme/um-cli) | `riyueGHB/um-cli` | Unlock Music CLI：批量转换加密音乐格式（跟随 GitHub 镜像） |
 
 ## 四、Fork：远程、系统、容器与网络（4）
 
@@ -63,6 +66,6 @@
 
 ## 维护说明
 
-- 当前数量：**自建 11 + Fork 17 = 28**。增删仓库或迁移可见性后同步更新本文件。
+- 当前数量：**自建 11 + Fork 20 = 31**。增删仓库或迁移可见性后同步更新本文件。
 - 每个 Fork 的同步配置位于 `.github/workflows/sync-upstream.yml`，使用 `github-fork-autosync v2.4.0`；版本巡检可运行 `fork_autosync.py check-updates --owner supdeme --verify-config`。
 - Fork 采用完整源码快照对齐并保留自身 `.github/workflows/`；Release 校验通过后才发布，默认不覆盖已发布附件。
